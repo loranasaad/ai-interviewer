@@ -1,10 +1,10 @@
-# 🎯 AI Interviewer
+# AI Interviewer
 
 AI-powered mock interview application that generates role-specific questions and evaluates answers using LLM-based scoring.
 
 ---
 
-## 🚀 Features
+## Features
 
 - Generate tailored interview questions from a job description  
 - Conduct a structured 7-question interview (behavioral + technical)  
@@ -14,7 +14,7 @@ AI-powered mock interview application that generates role-specific questions and
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 
 - Python 3.11  
 - Streamlit  
@@ -23,7 +23,7 @@ AI-powered mock interview application that generates role-specific questions and
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── app.py              # Entry point (Streamlit app)
@@ -38,7 +38,7 @@ AI-powered mock interview application that generates role-specific questions and
 
 ---
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 ### 1. Clone the repository
 
@@ -77,7 +77,7 @@ streamlit run app.py
 
 ---
 
-## 🧪 LLM-as-Judge (Optional)
+## LLM-as-Judge (Optional)
 
 `llm_as_a_judge.py` is a standalone script used to compare prompt variants and evaluate output quality using an LLM.
 
@@ -91,7 +91,7 @@ This is not required for the main app but demonstrates prompt evaluation techniq
 
 ---
 
-## ⚙️ Model Configuration
+## Model Configuration
 
 | Component   | Model        | Temperature |
 |------------|-------------|------------|
@@ -100,7 +100,7 @@ This is not required for the main app but demonstrates prompt evaluation techniq
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 ```
 streamlit==1.50.0
@@ -110,7 +110,7 @@ python-dotenv==1.2.1
 
 ---
 
-## 📌 Notes
+## Notes
 
 - Designed as a portfolio project demonstrating:
   - LLM integration  
@@ -120,6 +120,6 @@ python-dotenv==1.2.1
 
 ---
 
-## 🏷️ Tags
+## Tags
 
 `ai` `llm` `streamlit` `openai` `nlp` `prompt-engineering` `python`
